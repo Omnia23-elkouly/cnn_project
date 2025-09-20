@@ -1,0 +1,30 @@
+# Code Citations
+
+## License: unknown
+https://github.com/roca77/MachineLearning/tree/5487cdd55ee0b223de7afaaa20f4207b3d038fe6/training.py
+
+```
+,
+    layers.MaxPooling2D((2,2)),
+    
+    layers.Conv2D(64, (3,3), activation='relu'),
+    layers.MaxPooling2D((2,2)),
+    
+    layers.Conv2D(128, (3,3), activation
+```
+
+
+## License: unknown
+https://github.com/Howard8351/DeepLearningTest/tree/83ea66f144068d51bb1ed6960770b8f778520f2b/PythonApplication1/convolution_network_with_small_data.py
+
+```
+activation='relu'),
+    layers.MaxPooling2D((2,2)),
+    
+    layers.Conv2D(128, (3,3), activation='relu'),
+    layers.MaxPooling2D((2,2)),
+    
+    layers.Flatten(),
+    layers
+```
+
